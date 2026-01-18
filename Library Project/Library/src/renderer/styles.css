@@ -1,0 +1,231 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Typography */
+body {
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f7fc;
+}
+
+/* Layout and Containers */
+header {
+  background: #4CAF50;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1.8rem;
+}
+
+#library-app {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-section, .results-section, .library-section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* Inputs and Buttons */
+.search-section input {
+  width: calc(100% - 120px);
+  padding: 10px;
+  margin-right: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.search-section button {
+  padding: 10px 20px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.search-section button:hover {
+  background: #45a049;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding: 8px 12px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button.remove-btn {
+  background: #e74c3c;
+}
+
+button.remove-btn:hover {
+  background: #c0392b;
+}
+
+/* Export Button */
+#export-btn {
+  margin: 1rem 0;
+  display: inline-block;
+  padding: 12px 16px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#export-btn:hover {
+  background: #e69100;
+}/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and Font Styles */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f0f8ff; /* Soft blue */
+  color: #333;
+}
+
+.header {
+  background-color: #87CEEB; /* Light Blue */
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.landing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  gap: 2rem;
+}
+
+.landing-box {
+  display: block;
+  padding: 2rem;
+  background-color: #007BFF;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease;
+}
+
+.landing-box:hover {
+  background-color: #0056b3;
+}
+
+.search-section {
+  margin: 2rem;
+  text-align: center;
+}
+
+input {
+  padding: 0.8rem;
+  width: calc(100% - 120px);
+  margin-right: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+button {
+  padding: 0.8rem 1.5rem;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+ul {
+  list-style-type: none;
+  margin-top: 2rem;
+}
+
+li {
+  background-color: #f9f9f9;
+  margin: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Back to Landing Button */
+.back-btn {
+  margin: 1rem;
+  padding: 1rem 2rem;
+  background-color: #87CEEB; /* Light blue */
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #4682B4; /* Darker blue */
+}
