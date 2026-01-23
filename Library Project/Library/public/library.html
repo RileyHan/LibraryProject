@@ -12,8 +12,18 @@
   </header>
   <main>
     <div class="search-section">
-      <input id="search-my-library" type="text" placeholder="Search My Library...">
-      <button id="search-my-library-btn">Search</button>
+      <div class="search-item">
+        <label for="titleSearch">Search by Title:</label>
+        <input type="text" id="titleSearch" placeholder="Enter book title">
+      </div>
+      <div class="search-item">
+        <label for="authorSearch">Search by Author:</label>
+        <input type="text" id="authorSearch" placeholder="Enter author name">
+      </div>
+      <div class="search-item">
+        <label for="isbnSearch">Search by ISBN:</label>
+        <input type="text" id="isbnSearch" placeholder="Enter ISBN">
+      </div>
     </div>
     <div class="results-section">
       <ul id="my-library-list"></ul>
