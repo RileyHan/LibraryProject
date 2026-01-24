@@ -11,17 +11,34 @@
     <h1>My Library</h1>
   </header>
   <main>
+    <!-- Three Separate Search Bars -->
     <div class="search-section">
-      <input id="search-my-library" type="text" placeholder="Search My Library...">
-      <button id="search-my-library-btn">Search</button>
+      <h2>Search Your Library</h2>
+      <div class="search-item">
+        <label for="titleSearch">Search by Title:</label>
+        <input id="titleSearch" type="text" placeholder="Enter book title">
+      </div>
+      <div class="search-item">
+        <label for="authorSearch">Search by Author:</label>
+        <input id="authorSearch" type="text" placeholder="Enter author name">
+      </div>
+      <div class="search-item">
+        <label for="isbnSearch">Search by ISBN:</label>
+        <input id="isbnSearch" type="text" placeholder="Enter ISBN">
+      </div>
     </div>
+
+    <!-- My Library Book List -->
     <div class="results-section">
-      <ul id="my-library-list"></ul>
+      <h2>Your Library</h2>
+      <ul id="my-library-list">
+        <!-- Dynamically rendered books will display here -->
+      </ul>
     </div>
   </main>
-  <!-- Button to navigate back to the Landing Page -->
   <footer>
     <button class="back-btn" onclick="window.location.href='index.html'">Back</button>
   </footer>
+  <script src="../src/renderer/app.js" type="module"></script>
 </body>
 </html>
