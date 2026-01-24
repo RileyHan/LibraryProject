@@ -1,44 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Library</title>
   <link rel="stylesheet" href="../src/renderer/styles.css">
 </head>
+
 <body>
   <header class="header">
     <h1>My Library</h1>
   </header>
   <main>
-    <!-- Three Separate Search Bars -->
     <div class="search-section">
-      <h2>Search Your Library</h2>
-      <div class="search-item">
-        <label for="titleSearch">Search by Title:</label>
-        <input id="titleSearch" type="text" placeholder="Enter book title">
-      </div>
-      <div class="search-item">
-        <label for="authorSearch">Search by Author:</label>
-        <input id="authorSearch" type="text" placeholder="Enter author name">
-      </div>
-      <div class="search-item">
-        <label for="isbnSearch">Search by ISBN:</label>
-        <input id="isbnSearch" type="text" placeholder="Enter ISBN">
-      </div>
+      <!-- Three Search Bars -->
+      <input id="titleSearch" type="text" placeholder="Search by Title">
+      <input id="authorSearch" type="text" placeholder="Search by Author">
+      <input id="isbnSearch" type="text" placeholder="Search by ISBN">
+      <button id="searchButton">Search</button>
     </div>
-
-    <!-- My Library Book List -->
     <div class="results-section">
-      <h2>Your Library</h2>
-      <ul id="my-library-list">
-        <!-- Dynamically rendered books will display here -->
-      </ul>
+      <!-- Table Format -->
+      <table id="my-library-table" class="books-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Authors</th>
+            <th>Year</th>
+            <th>Publisher</th>
+            <th>ISBN</th>
+          </tr>
+        </thead>
+        <tbody id="my-library-list">
+          <!-- Rows will be dynamically populated here -->
+        </tbody>
+      </table>
     </div>
   </main>
   <footer>
     <button class="back-btn" onclick="window.location.href='index.html'">Back</button>
   </footer>
-  <script src="../src/renderer/app.js" type="module"></script>
+  <!-- Add Scripts for JavaScript functionality -->
+  <script type="module" src="../src/renderer/api.js"></script>
+  <script type="module" src="../src/renderer/ui.js"></script>
+  <script type="module" src="../src/renderer/app.js"></script>
 </body>
+
 </html>

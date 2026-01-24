@@ -1,44 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>All Books</title>
   <link rel="stylesheet" href="../src/renderer/styles.css">
 </head>
+
 <body>
   <header class="header">
     <h1>All Books</h1>
   </header>
   <main>
-    <!-- Three Separate Search Bars -->
     <div class="search-section">
-      <h2>Search for Books</h2>
-      <div class="search-item">
-        <label for="titleSearch">Search by Title:</label>
-        <input id="titleSearch" type="text" placeholder="Enter book title">
-      </div>
-      <div class="search-item">
-        <label for="authorSearch">Search by Author:</label>
-        <input id="authorSearch" type="text" placeholder="Enter author name">
-      </div>
-      <div class="search-item">
-        <label for="isbnSearch">Search by ISBN:</label>
-        <input id="isbnSearch" type="text" placeholder="Enter ISBN">
-      </div>
+      <!-- Three Search Bars -->
+      <input id="titleSearch" type="text" placeholder="Search by Title">
+      <input id="authorSearch" type="text" placeholder="Search by Author">
+      <input id="isbnSearch" type="text" placeholder="Search by ISBN">
+      <button id="searchButton">Search</button>
     </div>
-
-    <!-- Book Search Results -->
     <div class="results-section">
-      <h2>Search Results</h2>
-      <ul id="all-books-list">
-        <!-- Dynamically rendered book search results will appear here -->
-      </ul>
+      <!-- Table Format -->
+      <table id="all-books-table" class="books-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Authors</th>
+            <th>Year</th>
+            <th>Publisher</th>
+            <th>ISBN</th>
+          </tr>
+        </thead>
+        <tbody id="all-books-list">
+          <!-- Rows will be dynamically populated here -->
+        </tbody>
+      </table>
     </div>
   </main>
   <footer>
     <button class="back-btn" onclick="window.location.href='index.html'">Back</button>
   </footer>
-  <script src="../src/renderer/app.js" type="module"></script>
+  <!-- Add Scripts for functionality -->
+  <script type="module" src="../src/renderer/api.js"></script>
+  <script type="module" src="../src/renderer/ui.js"></script>
+  <script type="module" src="../src/renderer/app.js"></script>
 </body>
+
 </html>
